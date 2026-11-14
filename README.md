@@ -48,6 +48,8 @@ O **Carro Seguro** é um projeto 100% gratuito e independente. Se quiseres apoia
 ## 📢 Sugestões e Feedback
 Tens alguma ideia de melhoria ou encontraste um erro? Podes enviar o teu feedback diretamente através do Formulário de Sugestões dentro da aplicação
 
+## 📢
+UPDATE: Atualizados alertas para incluir alerta trimestral. A periodicidade de repetição (Não, Semanal, Mensal, Trimestral ou Anual)
 ---
 
 *Nota legal: As cópias digitais e os alertas guardados na aplicação destinam-se exclusivamente a uso pessoal e de consulta, não substituindo os documentos físicos originais exigidos por lei.*
